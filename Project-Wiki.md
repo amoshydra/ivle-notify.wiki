@@ -47,7 +47,7 @@ API call is abstracted inside `controllers/requester.js`. A HTTP request can be 
 #### Example: ####
 A request to `https://ivle.nus.edu.sg/api/Lapi.svc/Modules?APIKey=${apiKey}&AuthToken=${authToken}&Duration=${duration}&IncludeAllInfo=${includeAllInfo}` can be broken down into:
 
-```
+```javascript
 let service = 'Modules';
 let authParams = {
   apiKey: '1a2B3c4D5e6F7g8H9i0J1',
